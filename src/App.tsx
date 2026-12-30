@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { site } from "./data/site";
+import HeroScene from "./components/HeroScene";
 
 type Theme = "light" | "dark";
 
@@ -425,7 +426,7 @@ export default function App() {
 
       <section className="hero" aria-label={site.hero.caption}>
         <div className="hero-stage">
-          <img className="hero-image" src={site.hero.image} alt={site.hero.imageAlt} />
+          <HeroScene />
           <div className="hero-topfade" />
           <div className="hero-fade" />
         </div>
