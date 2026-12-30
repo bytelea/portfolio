@@ -412,7 +412,7 @@ export default function App() {
           <div className="intro-copy">
             <NameMark />
             <p className="headline">
-              {site.headline} at <em>{site.headlineOrg}</em> ({site.headlineWhen}).
+              {site.headline} at <em>{site.headlineOrg}</em>
             </p>
             <div className="intro-links">
               <a className="hero-link" href="#projects">
