@@ -60,6 +60,6 @@ Import the repository in Vercel. Use:
 
 ## Credits
 
-Hero image: The Old Port of Dubrovnik, Croatia (oil painting).
+Hero image: Dubrovnik Old Town and Lokrum island, Croatia (painting, shown in black and white).
 
 Map tiles © OpenStreetMap contributors.
