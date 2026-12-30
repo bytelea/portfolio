@@ -38,7 +38,7 @@ The Now section is an album strip. Each entry has:
 
 Tapping a cover plays a short Apple Music preview. Only one preview plays at a time. To change a pick, update those fields and replace the image in `public/covers/`.
 
-The hero engraving is `public/dublin-from-phoenix-park.jpg`. If a headshot is added later, put the file in `public/` and set `photo` in the data file.
+The hero image is `public/dubrovnik.jpg`. If a headshot is added later, put the file in `public/` and set `photo` in the data file.
 
 ## Deploy
 
@@ -60,6 +60,6 @@ Import the repository in Vercel. Use:
 
 ## Credits
 
-Hero image: *Dublin, from Phoenix Park*, drawn by George Petrie and engraved by Edward Goodall, from *Dublin delineated in twenty-six views* (1837). Public domain, via Wikimedia Commons / British Library.
+Hero image: The Old Port of Dubrovnik, Croatia (oil painting).
 
 Map tiles © OpenStreetMap contributors.

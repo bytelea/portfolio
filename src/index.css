@@ -120,7 +120,7 @@ a { text-decoration: none; }
 .hero-stage {
   position: relative;
   width: 100%;
-  aspect-ratio: 2000 / 849;
+  aspect-ratio: 3 / 1;
   overflow: hidden;
 }
 
@@ -128,7 +128,7 @@ a { text-decoration: none; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 50%;
   filter: grayscale(0.12) sepia(0.1) contrast(0.97);
 }
 
@@ -701,7 +701,7 @@ a { text-decoration: none; }
   justify-content: flex-end;
   background:
     linear-gradient(180deg, rgba(11, 13, 19, 0.18), rgba(11, 13, 19, 0.88)),
-    url("/dublin-from-phoenix-park.jpg") center / cover;
+    url("/dubrovnik.jpg") center / cover;
 }
 
 .project-face h2 {

@@ -17,10 +17,10 @@ export const site = {
       "Lea Stanisavljevic is a Data Science and AI student at TU Dublin in Ireland. Incoming SAP iXp Technical Support Engineer Intern from February 2027.",
   },
   hero: {
-    image: "/dublin-from-phoenix-park.jpg",
-    imageAlt: "Engraving of Dublin from Phoenix Park, 1837",
-    caption: "Dublin, from Phoenix Park",
-    credit: "Drawn by George Petrie; engraved by Edward Goodall (1837)",
+    image: "/dubrovnik.jpg",
+    imageAlt: "Painting of the Old Port of Dubrovnik, Croatia",
+    caption: "Dubrovnik, Croatia",
+    credit: "The Old Port, oil on canvas",
   },
   about: [
     "I study BSc Data Science & Artificial Intelligence at Technological University Dublin (2025–2028 expected). I will join SAP as an incoming iXp Technical Support Engineer Intern in February 2027.",
