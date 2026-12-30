@@ -89,6 +89,41 @@ function NameMark() {
   );
 }
 
+const organisationLinks: Record<string, string> = {
+  "SAP": "https://www.sap.com/uk/index.html",
+  "Trace": "https://traceclips.com",
+  "Infobip": "https://www.infobip.com",
+  "Notion": "https://www.notion.com/en-gb",
+  "Hackathon Hub": "https://hackathonhub.eu",
+  "Rewriting the Code": "https://rewritingthecode.org",
+  "NASA Space Apps": "https://www.spaceappschallenge.org",
+  "Dell": "https://www.dell.com",
+  "Technological University Dublin": "https://www.tudublin.ie",
+  "TU Dublin": "https://www.tudublin.ie",
+  "Rathmines College FET": "https://www.rathminescollege.ie",
+};
+
+const organisationPattern = new RegExp(
+  `\\b(${Object.keys(organisationLinks).sort((a, b) => b.length - a.length).join("|")})\\b`,
+  "g",
+);
+
+function LinkedText({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(organisationPattern).map((part, index) =>
+        Object.hasOwn(organisationLinks, part) ? (
+          <a key={index} className="organisation-link" href={organisationLinks[part]} target="_blank" rel="noreferrer">
+            {part}
+          </a>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  );
+}
+
 function formatClock(date: Date) {
   const time = new Intl.DateTimeFormat("en-GB", {
     timeZone: site.map.timeZone,
@@ -412,7 +447,7 @@ export default function App() {
           <div className="intro-copy">
             <NameMark />
             <p className="headline">
-              {site.headline} at <em>{site.headlineOrg}</em>
+              <LinkedText text={site.headline} /> at <em><LinkedText text={site.headlineOrg} /></em>
             </p>
             <div className="intro-links">
               <a className="hero-link" href="#projects">
@@ -433,7 +468,7 @@ export default function App() {
           <div>
             <div className="about-grid">
               {site.about.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
+                <p key={paragraph}><LinkedText text={paragraph} /></p>
               ))}
             </div>
             <p className="skills">{site.skills.join(" · ")}</p>
@@ -446,8 +481,8 @@ export default function App() {
             {site.experience.map((item) => (
               <div className="exp-row" key={`${item.org}-${item.role}`}>
                 <div>
-                  <p className="exp-org">{item.org}</p>
-                  <p className="exp-role">{item.role}</p>
+                  <p className="exp-org"><LinkedText text={item.org} /></p>
+                  <p className="exp-role"><LinkedText text={item.role} /></p>
                 </div>
                 <p className="exp-meta">{item.dates}</p>
               </div>
@@ -461,8 +496,8 @@ export default function App() {
             {site.community.map((item) => (
               <div className="exp-row" key={`${item.org}-${item.role}`}>
                 <div>
-                  <p className="exp-org">{item.org}</p>
-                  <p className="exp-role">{item.role}</p>
+                  <p className="exp-org"><LinkedText text={item.org} /></p>
+                  <p className="exp-role"><LinkedText text={item.role} /></p>
                 </div>
                 <p className="exp-meta">{item.dates}</p>
               </div>
@@ -476,8 +511,8 @@ export default function App() {
             {site.education.map((item) => (
               <div className="exp-row" key={`${item.org}-${item.role}`}>
                 <div>
-                  <p className="exp-org">{item.org}</p>
-                  <p className="exp-role">{item.role}</p>
+                  <p className="exp-org"><LinkedText text={item.org} /></p>
+                  <p className="exp-role"><LinkedText text={item.role} /></p>
                 </div>
                 <p className="exp-meta">{item.dates}</p>
               </div>

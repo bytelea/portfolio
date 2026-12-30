@@ -855,3 +855,15 @@ a { text-decoration: none; }
 .lately { grid-column: 2 / -1; margin-top: 1.5rem; }
 @media (max-width: 760px) { .lately { grid-column: auto; } }
 .skills.languages { margin-top: 4px; }
+
+a.organisation-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+a.organisation-link:hover,
+a.organisation-link:focus-visible {
+  text-decoration-color: currentColor;
+}
