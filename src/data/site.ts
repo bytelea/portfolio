@@ -9,7 +9,7 @@ export const site = {
   email: "leastan5757@gmail.com",
   github: "https://github.com/bytelea",
   linkedin: "https://www.linkedin.com/in/lea-stanisavljevic/",
-  photo: "/lea.jpg",
+  photo: "/lea.png",
   photoAlt: "Lea Stanisavljevic",
   seo: {
     title: "Lea Stanisavljevic — Data Science & AI",
