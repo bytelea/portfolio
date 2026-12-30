@@ -26,7 +26,10 @@ export const site = {
     "I study BSc Data Science & Artificial Intelligence at Technological University Dublin (graduating in 2028). I will join SAP as an incoming iXp Technical Support Engineer Intern in February 2027.",
     "My interests span across machine learning, AI, data science, and bioinformatics. Outside coursework I enjoy building practical projects, attending hackathons, and connecting with student and technology communities across Ireland. In my free time I love gaming, cooking and reading.",
   ],
-  languages: ["English (fluent)", "Croatian (native)"],
+  languages: [
+    { name: "English", level: "Fluent" },
+    { name: "Croatian", level: "Native" },
+  ],
   skills: [
     "Python",
     "SQL",

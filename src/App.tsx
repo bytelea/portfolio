@@ -437,7 +437,6 @@ export default function App() {
               ))}
             </div>
             <p className="skills">{site.skills.join(" · ")}</p>
-            <p className="skills languages">Languages: {site.languages.join(" · ")}</p>
           </div>
         </section>
 
@@ -481,6 +480,20 @@ export default function App() {
                   <p className="exp-role">{item.role}</p>
                 </div>
                 <p className="exp-meta">{item.dates}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="band" id="languages">
+          <p className="band-label">Languages</p>
+          <div>
+            {site.languages.map((item) => (
+              <div className="exp-row" key={item.name}>
+                <div>
+                  <p className="exp-org">{item.name}</p>
+                </div>
+                <p className="exp-meta">{item.level}</p>
               </div>
             ))}
           </div>
