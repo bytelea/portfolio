@@ -455,6 +455,36 @@ export default function App() {
           </div>
         </section>
 
+        <section className="band" id="community">
+          <p className="band-label">Community</p>
+          <div>
+            {site.community.map((item) => (
+              <div className="exp-row" key={`${item.org}-${item.role}`}>
+                <div>
+                  <p className="exp-org">{item.org}</p>
+                  <p className="exp-role">{item.role}</p>
+                </div>
+                <p className="exp-meta">{item.dates}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="band" id="education">
+          <p className="band-label">Education</p>
+          <div>
+            {site.education.map((item) => (
+              <div className="exp-row" key={`${item.org}-${item.role}`}>
+                <div>
+                  <p className="exp-org">{item.org}</p>
+                  <p className="exp-role">{item.role}</p>
+                </div>
+                <p className="exp-meta">{item.dates}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="band" id="now">
           <p className="band-label">Now</p>
           <div className="now-grid">

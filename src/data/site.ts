@@ -44,23 +44,25 @@ export const site = {
   experience: [
     {
       org: "SAP",
-      role: "iXp Incoming Technical Support Engineer Intern",
+      role: "Incoming iXp Technical Support Engineer Intern",
       dates: "Starting Feb 2027",
     },
+    {
+      org: "Trace",
+      role: "Growth & Product Operations",
+      dates: "Jul–Oct 2026",
+    },
+    {
+      org: "Infobip (Anam Technologies)",
+      role: "Marketing & Web Intern",
+      dates: "2022–2023",
+    },
+  ],
+  community: [
     {
       org: "Notion",
       role: "Campus Leader, TU Dublin",
       dates: "2026–Present",
-    },
-    {
-      org: "Dell",
-      role: "STEM Aspire Mentee",
-      dates: "2026",
-    },
-    {
-      org: "NASA Space Apps",
-      role: "Campus Ambassador",
-      dates: "2026",
     },
     {
       org: "Hackathon Hub",
@@ -73,19 +75,21 @@ export const site = {
       dates: "Present",
     },
     {
-      org: "Trace",
-      role: "Growth & Product Operations",
-      dates: "Jul–Oct 2026",
+      org: "NASA Space Apps",
+      role: "Campus Ambassador",
+      dates: "2026",
     },
     {
-      org: "Infobip (Anam Technologies)",
-      role: "Marketing & Web Intern",
-      dates: "2022–2023",
+      org: "Dell",
+      role: "STEM Aspire Mentee",
+      dates: "2026",
     },
+  ],
+  education: [
     {
       org: "TU Dublin",
-      role: "BSc Data Science & AI",
-      dates: "2025–2028 expected",
+      role: "BSc Data Science & Artificial Intelligence",
+      dates: "Graduating 2028",
     },
   ],
   // Edit album picks here. Cover files live in public/covers/.
