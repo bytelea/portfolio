@@ -437,6 +437,7 @@ export default function App() {
               ))}
             </div>
             <p className="skills">{site.skills.join(" · ")}</p>
+            <p className="skills languages">Languages: {site.languages.join(" · ")}</p>
           </div>
         </section>
 

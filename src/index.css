@@ -855,3 +855,4 @@ a { text-decoration: none; }
 
 .lately { grid-column: 2 / -1; margin-top: 1.5rem; }
 @media (max-width: 760px) { .lately { grid-column: auto; } }
+.skills.languages { margin-top: 4px; }
