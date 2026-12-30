@@ -91,6 +91,11 @@ export const site = {
       role: "BSc Data Science & Artificial Intelligence",
       dates: "Graduating 2028",
     },
+    {
+      org: "Rathmines College FET",
+      role: "Level 6 Software Engineering",
+      dates: "2023–2025",
+    },
   ],
   // Edit album picks here. Cover files live in public/covers/.
   // previewUrl values come from the iTunes Lookup API and can be refreshed if a preview expires.
