@@ -60,6 +60,6 @@ Import the repository in Vercel. Use:
 
 ## Credits
 
-Hero image: Dubrovnik Old Town and Lokrum island, Croatia (painting, shown in black and white).
+Hero image: Anton Perko, View of Ragusa (Dubrovnik), 1896. Public domain, via Wikimedia Commons.
 
 Map tiles © OpenStreetMap contributors.

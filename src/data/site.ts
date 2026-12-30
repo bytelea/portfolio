@@ -18,9 +18,9 @@ export const site = {
   },
   hero: {
     image: "/dubrovnik.jpg",
-    imageAlt: "Black and white painting of Dubrovnik Old Town rooftops and Lokrum island",
+    imageAlt: "View of Dubrovnik old harbour by Anton Perko, 1896",
     caption: "Dubrovnik, Croatia",
-    credit: "Old Town rooftops and Lokrum island",
+    credit: "Anton Perko, View of Ragusa (1896)",
   },
   about: [
     "I study BSc Data Science & Artificial Intelligence at Technological University Dublin (2025–2028 expected). I will join SAP as an incoming iXp Technical Support Engineer Intern in February 2027.",
