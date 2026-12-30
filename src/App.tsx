@@ -25,9 +25,7 @@ function useTheme() {
 
 function NameMark() {
   const full = `${site.name}.`;
-  const short = site.initials;
   const [text, setText] = useState(full);
-  const [shortMode, setShortMode] = useState(false);
 
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -59,16 +57,11 @@ function NameMark() {
 
     const loop = async () => {
       while (!cancelled) {
-        setShortMode(false);
         setText(full);
         await wait(1800);
         await erase(full, 38);
-        setShortMode(true);
-        await type(short, 70);
-        await wait(1500);
-        await erase(short, 70);
-        setShortMode(false);
-        await type(full, 42);
+        await wait(500);
+        await type(full, 70);
       }
     };
 
@@ -77,12 +70,12 @@ function NameMark() {
       cancelled = true;
       window.clearTimeout(timer);
     };
-  }, [full, short]);
+  }, [full]);
 
   return (
     <h1 className="hero-name">
       <span className="sr-only">{full}</span>
-      <span aria-hidden="true" style={{ fontStyle: shortMode ? "normal" : "italic" }}>
+      <span aria-hidden="true" style={{ fontStyle: "italic" }}>
         {text}
         <span className="hero-caret" />
       </span>
