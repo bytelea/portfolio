@@ -24,7 +24,7 @@ export const site = {
   },
   about: [
     "I study BSc Data Science & Artificial Intelligence at Technological University Dublin (2025–2028 expected). I will join SAP as an incoming iXp Technical Support Engineer Intern in February 2027.",
-    "My interests span machine learning, artificial intelligence, data science, and bioinformatics. Outside coursework I enjoy building practical projects, taking part in hackathons, and connecting with student and technology communities across Ireland.",
+    "My interests span machine learning, artificial intelligence, data science, and bioinformatics. Outside coursework I enjoy building practical projects, taking part in hackathons, and connecting with student and technology communities across Ireland. Away from the screen I love gaming, cooking and reading.",
   ],
   skills: [
     "Python",
@@ -90,6 +90,12 @@ export const site = {
   ],
   // Edit album picks here. Cover files live in public/covers/.
   // previewUrl values come from the iTunes Lookup API and can be refreshed if a preview expires.
+  // Edit what you're playing, reading and cooking here.
+  lately: [
+    { label: "Playing", value: "GTA VI", detail: "Cyberpunk 2077" },
+    { label: "Reading", value: "The Bullet That Missed", detail: "Richard Osman · Thursday Murder Club, book 3" },
+    { label: "Cooking", value: "Burek", detail: "Hamburger Helper soup" },
+  ],
   now: {
     label: "On rotation",
     albums: [

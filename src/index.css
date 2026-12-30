@@ -852,3 +852,6 @@ a { text-decoration: none; }
   html { scroll-behavior: auto; }
   .hero-caret { animation: none; }
 }
+
+.lately { grid-column: 2 / -1; margin-top: 1.5rem; }
+@media (max-width: 760px) { .lately { grid-column: auto; } }

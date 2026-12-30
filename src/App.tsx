@@ -461,6 +461,17 @@ export default function App() {
             <MusicCard />
             <MapCard />
           </div>
+          <div className="lately">
+            {site.lately.map((item) => (
+              <div className="exp-row" key={item.label}>
+                <div>
+                  <p className="exp-org">{item.value}</p>
+                  <p className="exp-role">{item.detail}</p>
+                </div>
+                <p className="exp-meta">{item.label}</p>
+              </div>
+            ))}
+          </div>
         </section>
 
         <section className="band" id="projects">
